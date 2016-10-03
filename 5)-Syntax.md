@@ -6,7 +6,7 @@
 #.Whitespace at the beginning is not necessary.
 ```
 ##Separators
-` `, `;`, and newlines can be used interchangeably – either for readability or parser cues.
+` ` and newlines can be used interchangeably – either for readability or parser cues.
 ```
 #. Readability
 #.............
@@ -21,6 +21,15 @@ a \ ["asdf" "1324" "xyz"]
 #. VS
 1234 567
 ```
+
+In addition, you may need to use a semicolon to separate an expression.
+```
+a\@5;[1 2 a4;5]
+#. VS
+a\@5[1 2 a4 5]
+```
+What's the difference? Well, the first line is 2 expressions: a declaration and a list, but the second line is merely an application nested inside a declaration. Also, inside the list, there is a 1-argument application for the first line, but the second line contains a 2-argument application.
+
 ##Types
 ###Number `num`
 Numbers can have a precision of up to 1000 as set with the `E` function. Negation is achieved with the `_` function.
