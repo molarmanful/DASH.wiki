@@ -28,6 +28,6 @@ So, what's the big deal about DASH?
 
 > Artistic yet functional.
 
-> Made by the lazy for the lazy.
+> Strict yet loose.
 
-> Highly adaptive.
+> Made by the lazy for the lazy.
