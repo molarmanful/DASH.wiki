@@ -1,0 +1,107 @@
+#Syntax
+##Comments
+```
+#. This is a comment.
+#. Comments are single-line.
+#.Whitespace at the beginning is not necessary.
+```
+##Separators
+` `, `;`, and newlines can be used interchangeably – either for readability or parser cues.
+```
+#. Readability
+#.............
+a\["asdf""1324""xyz"]& a1
+#. VS
+a \ ["asdf" "1324" "xyz"]
+& a 1
+
+#. Parser Cues
+#.............
+1234567
+#. VS
+1234 567
+```
+##Types
+###Number `num`
+Numbers can have a precision of up to 1000 as set with the `E` function. Negation is achieved with the `_` function.
+```
+1234
+1.234
+.234
+0.234
+5.8e6
+5.8e-6
+```
+###String `str`
+Strings are a bit strange in terms of escaping.
+```
+"asdf"     #. => asdf
+"a\sdf"    #. => a\sdf
+"a\\sdf"   #. => a\sdf
+"a\\\sdf"  #. => a\\sdf
+"a\\\\sdf" #. => a\\sdf
+"\"asdf"   #. => "asdf
+"asdf\\"   #. => asdf\
+"as
+df"        #. Strings can be multiline.
+
+#. You can leave out the trailing quote at the end of a program.
+"asdf
+```
+###List `ls`
+Lists are zero-indexed and can contain all data types.
+```
+[1 2 3 4]
+[1 "asdf" 2 3 4]
+[1"asdf"2 3 4]   #. Spaces are only necessary for parser cues
+
+#. You can leave out the trailing bracket at the end of a program.
+[1 2 3 4"asdf
+```
+###Expression `arg`
+An expression executes everything inside it before returning the last result. This can also be used as a parser cue.
+```
+(5 6 7)    #. => 7
+("asdf" 7) #. => 7
+
+#. You can leave out the trailing parenthesis at the end of a program.
+("asdf"7
+```
+###Name `fn`
+Names are valid function/variable names matched by the regex `/[^ \n;0-9".[\]\\()@#TF]+/g`. You may need to separate names with spaces; for example, `+-` is very different from `+ -`.
+###Application `app`
+Basically, taking a function and applying it to a data type. Applications are right-associative, meaning they will be parsed right-to-left when possible. You may need parentheses if you want an application to be parsed from the left.
+```
+#. f is the function, x is applied to f
+f x
+#. f is the function, x is applied to f, y is applied to f x
+(f x)y
+```
+###Partial Application `pt`
+All functions with more than one argument curry their arguments, allowing for partial applications.
+```
+#. + takes 2 arguments, so this will return a partial application
++5
+```
+###Lambda `def` and Argument `a`
+DASH's lambda system is a zero-based version of De Bruijn indices. `@` is a lambda that takes in one argument to apply to an expression. Lambdas are treated as normal functions. `#` in front of an integer `n` references the `n`th nested lambda's argument.
+```
+#. A lambda that takes an argument and returns that argument
+@#0
+#. A lambda that takes 2 arguments via currying and returns the second argument
+#. aka the K-combinator
+@@#1
+```
+###Variable Declarations `var`
+Takes an expression and stores it to a valid name for future use.
+```
+#. Store 5 to a
+a\5
+#. Store @#0 to b
+b\@#0
+
+#. Calling variables as a value
+#a #. => 5
+#. Calling variables as functions
+b 8 #. => 8
+```
