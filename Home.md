@@ -1,1 +1,1 @@
-Welcome to the DASH wiki!
+Welcome to the DASH wiki! Tutorials and documentation will be posted here.
