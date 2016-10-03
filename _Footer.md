@@ -1,0 +1,1 @@
+DASH is free and open-sourced under the MIT License. Issues, pull requests, and dank memes are appreciated!
