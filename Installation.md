@@ -3,5 +3,4 @@ It's quite simple, really. Make sure you have Node v6+ installed on your system,
 ```
 npm install -g dashlang
 ```
-
-I told you it was simple!
+This will install the CLI for DASH.
