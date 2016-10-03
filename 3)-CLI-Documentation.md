@@ -1,8 +1,8 @@
 #CLI Documentation
+##`dash`
 ```
 dash --f=path/to/code.dash [--expr]
 ```
-##`dash`
 Flags|Description
 ---|---
 `f`|Required, string. Path to file containing code.
