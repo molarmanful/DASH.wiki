@@ -6,7 +6,7 @@
 #.Whitespace at the beginning is not necessary.
 ```
 ##Separators
-` ` and newlines can be used interchangeably – either for readability or parser cues.
+Spaces and newlines can be used interchangeably – either for readability or parser cues.
 ```
 #. Readability
 a\["asdf""1324""xyz"]& a1
