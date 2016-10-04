@@ -1,4 +1,3 @@
-#CLI Documentation
 ##`dash`
 ```
 dash --f=path/to/code.dash [--expr]
