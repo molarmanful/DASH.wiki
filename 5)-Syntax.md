@@ -1,4 +1,3 @@
-#Syntax
 ##Comments
 ```
 #. This is a comment.
