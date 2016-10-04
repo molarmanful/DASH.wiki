@@ -1,4 +1,3 @@
-#Ideology
 Let's look at some Javascript, shall we?
 ```js
 for(var x=0;x<100;x++){
