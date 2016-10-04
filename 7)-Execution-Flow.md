@@ -46,4 +46,4 @@ a\@+1 2 #. Initial code (unparsed representation)
 @+1 2   #. Set a to the lambda.
         #. We cannot simplify the expression further.
 ```
-*Note*: The body of the lambda is never evaluated until an argument is applied to the lambda.
+**Note**: The body of the lambda is never evaluated until an argument is applied to the lambda.
