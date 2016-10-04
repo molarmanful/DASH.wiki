@@ -1,4 +1,3 @@
-#Execution Flow
 This section is really good-to-know, rather than need-to-know. DASH is split into 2 stages: parsing and interpreting.
 
 ##Parsing
