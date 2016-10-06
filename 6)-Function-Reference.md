@@ -61,6 +61,7 @@ con `&`|iterable, iterable|concatenation
 rev|iterable|reverse
 get `:`|iterable, number / list of numbers|modular indexing; passing list of numbers as 2nd arg returns multiple indices
 map `->`|function, iterable|apply each item in list to function
+fold `+>`|list w/ function and expression, iterable|expression is accumulator, folds w/ function and iterable
 sort|iterable|sort iterable
 sum|iterable|add all items in iterable
 prod|iterable|multiply all items in iterable
