@@ -4,7 +4,7 @@ for(var x=0;x<100;x++){
   console.log(String.fromCharCode(x));
 }
 ```
-Some flaws I find with this structure:
+Some flaws<sup>[1](#f)</sup> I find with this structure:
 
 - I just don't like those `for` loops.
 - Long function names = more characters to type out
@@ -22,6 +22,7 @@ Here, we have a short little DASH program that does the same thing. Of course, i
 "
 ```
 
+<small><a name="f">1</a>: The code _can_ be shortened down to `String.fromCharCode(...Array(100).keys()).replace(/./g,'$&\n')`. But 1) few people would do this, and 2) long function names.</small>
 ---
 So, what's the big deal about DASH?
 
