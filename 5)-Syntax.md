@@ -94,6 +94,7 @@ DASH's lambda system uses De Bruijn indices. `@` is a lambda that takes in one a
 ```
 #. A lambda that takes an argument and returns that argument
 @#1
+#. aka the I-combinator
 #. A lambda that takes 2 arguments via currying and returns the first argument
 #. aka the K-combinator
 @@#2
