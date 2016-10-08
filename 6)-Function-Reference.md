@@ -48,7 +48,7 @@ tc|string|to charcode
 bool `,!`|expression|to boolean
 num `,$`|string|to number
 str `,'`|expression|to string
-src `,,`|expression|to source string
+src `,,`|expression|converts given parse tree during runtime into a source string
 type|expression|expression type
 
 ##Iterables
