@@ -89,6 +89,6 @@ split `<>`|string, string|split 1st arg using 2nd arg
 ##Function
 **Name**|**Arguments**|**Info**
 ---|---|---
-app `,`|function, function|apply 2nd arg to 1st arg
+S|function, function|apply 2nd arg to 1st arg
 sleep `%,`|number|halt the program for number microseconds
-arev `<,`|function/partial application|returns a function that applies arguments in reverse order; **only works on builtins**
+T|function/partial application, |returns a function that applies arguments in reverse order; **only works on builtins**
