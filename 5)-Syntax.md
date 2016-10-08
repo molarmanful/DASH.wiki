@@ -94,9 +94,9 @@ DASH's lambda system uses De Bruijn indices. `@` is a lambda that takes in one a
 ```
 #. A lambda that takes an argument and returns that argument
 @#1
-#. A lambda that takes 2 arguments via currying and returns the second argument
+#. A lambda that takes 2 arguments via currying and returns the first argument
 #. aka the K-combinator
-@@#1
+@@#2
 ```
 ###Variable Declarations `var`
 Takes an expression and stores it to a valid name for future use.
@@ -104,7 +104,7 @@ Takes an expression and stores it to a valid name for future use.
 #. Store 5 to a
 a\5
 #. Store @#0 to b
-b\@#0
+b\@#1
 
 #. Calling variables as a value
 #a #. => 5
