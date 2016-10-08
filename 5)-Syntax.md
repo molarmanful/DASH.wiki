@@ -90,10 +90,10 @@ All functions with more than one argument curry their arguments, allowing for pa
 +5
 ```
 ###Lambda `def` and Argument `a`
-DASH's lambda system is a zero-based version of De Bruijn indices. `@` is a lambda that takes in one argument to apply to an expression. Lambdas are treated as normal functions. `#` in front of an integer `n` references the `n`th nested lambda's argument.
+DASH's lambda system uses De Bruijn indices. `@` is a lambda that takes in one argument to apply to an expression. Lambdas are treated as normal functions. `#` in front of an integer `n` references the `n`th nearest nested lambda's argument.
 ```
 #. A lambda that takes an argument and returns that argument
-@#0
+@#1
 #. A lambda that takes 2 arguments via currying and returns the second argument
 #. aka the K-combinator
 @@#1
