@@ -104,11 +104,25 @@ Takes an expression and stores it to a valid name for future use.
 ```
 #. Store 5 to a
 a\5
-#. Store @#0 to b
+#. Store @#1 to b
 b\@#1
 
 #. Calling variables as a value
 #a #. => 5
 #. Calling variables as functions
 b 8 #. => 8
+```
+###Conditional `cond`
+Takes a condition expression and 2 expressions, evaluating one or the other depending on the condition's truth value.
+```
+[T?T?F]
+#. is the same as
+[T??F]
+#. or
+[T?T?]
+#. or
+[T??]
+
+[T?5?6] #. => 1
+[F?5?6] #. => 6
 ```
