@@ -38,6 +38,7 @@ eq `=`|expression, expression|checks if 2 expressions are loosely equal
 eqs `==`|expression, expression|checks if 2 expressions are strictly equal
 if `?`|expression, list w/ 2 functions|if the expression is truthy, apply `T` to the 1st function in the list; otherwise, apply `F` to the 2nd function in the list
 not `!`|expression|logical NOT
+and, or, xor|expression,expression|logical AND, OR, and XOR
 
 ##Conversion
 **Name**|**Arguments**|**Info**
@@ -84,7 +85,7 @@ Some of these functions may apply to numbers, too.
 
 **Name**|**Arguments**|**Info**
 ---|---|---
-split `<>`|string, string|split 1st arg using 2nd arg
+split `<>`|regex, string|split 1st arg using 2nd arg
 
 ##Function
 **Name**|**Arguments**|**Info**
