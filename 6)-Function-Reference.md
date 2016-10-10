@@ -94,4 +94,4 @@ S|expression, expression|apply 2nd arg to 1st arg
 K|expression, expression|return 1st arg
 I|expression|return expression
 sleep `%,`|number|halt the program for number microseconds
-T|function/partial application, |returns a function that applies arguments in reverse order; **only works on builtins**
+T|function/partial application|returns a function that applies arguments in reverse order; **only works on builtins**
