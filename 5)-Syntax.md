@@ -129,3 +129,9 @@ Takes a condition expression and 2 expressions, evaluating one or the other depe
 #. each non-condition part can take multiple expressions
 [T?+4 5;-6 7?9 8 6]
 ```
+###Regular Expression `rgx`
+Not considered or treated as a true datatype, but is a standard format nonetheless. Regex's can either be a standalone string or a list with the regex body and its flag. DASH uses EMCAScript-flavored regex, although there are plans to create a custom flavor.
+```
+".+\s" #. A basic regex
+[".+\s","g"] #. A regex with the global flag
+```
