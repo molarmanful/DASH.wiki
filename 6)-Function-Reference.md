@@ -78,7 +78,6 @@ chunk `<|>`|iterable, number|chunk the iterable into parts with lengths of numbe
 max, min|list of numbers|maximum and minimum numbers
 rng|number, number|exclusive range
 join `><`|list, string|join list using string
-fib|number|output a list (length is given as arg) of Fibonacci numbers from 0
 
 ##String
 Some of these functions may apply to numbers, too.
