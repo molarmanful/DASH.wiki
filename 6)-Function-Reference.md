@@ -86,6 +86,9 @@ Some of these functions may apply to numbers, too.
 **Name**|**Arguments**|**Info**
 ---|---|---
 split `<>`|regex, string|split 1st arg using 2nd arg
+mstr|regex, string|returns a list of all regex matches on the string, excluding capture group matches
+xstr|regex, string|returns a list of the first regex match overall along with the first match per capture group
+rstr|list w/ regex and substitution function/string, string|replace any matches in the string using the substitution function (which should take in a `xstr`-style list and return a substitution string/data) or string
 
 ##Function
 **Name**|**Arguments**|**Info**
