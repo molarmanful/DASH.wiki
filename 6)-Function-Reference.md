@@ -66,7 +66,6 @@ fold `+>`|list w/ function and expression, iterable|expression is accumulator, f
 tkwh `_>`|function, iterable|drops elements from iterable until function returns truthy
 fltr `!>`|function, iterable|remove elements that return falsy when applied to function
 find `:>`|function, iterable|returns first element that returns truthy when applied to function
-ifind `$:>`|function, iterable|returns index of first element that returns truthy when applied to function
 sort|iterable|sort iterable
 sum|iterable|add all items in iterable
 prod|iterable|multiply all items in iterable
