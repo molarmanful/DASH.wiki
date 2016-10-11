@@ -100,7 +100,7 @@ DASH's lambda system uses a zero-indexed version of De Bruijn indices. `@` is a 
 @@#1
 ```
 ###Variable Declarations `var`
-Takes an expression and stores it to a valid name for future use.
+Takes an expression and stores it to a valid name for future use. Variables can only be stored once; any future attempts to store another value to that variable will have no effect on the variable's value.
 ```
 #. Store 5 to a
 a\5
