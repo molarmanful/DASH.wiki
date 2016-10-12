@@ -37,6 +37,7 @@ Numbers can have a precision of up to 1000 as set with the `E` function. Negatio
 0.234
 5.8e6
 5.8e-6
+oo #. Infinity
 ```
 ###String `str`
 Strings are a bit strange in terms of escaping.
