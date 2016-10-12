@@ -15,17 +15,17 @@ All of these functions are done with the help of All trig-related functions use 
 **Name**|**Arguments**|**Info**
 ---|---|---
 E|0 < integer <= 1000|sets decimal precision of numbers
-abs `||`|number|absolute value of number
+abs|number|absolute value of number
 asin, acos, atan, asinh, acosh, atanh|number|arctrig functions
 atant|number, number|uses 2nd arg to determine sign of the atan function
-floor `|_`, trunc `|-`, ceil `|'`, round `|:`|number|rounding functions
+floor, trunc, ceil, round|number|rounding functions
 sin, cos, tan, sinh, cosh, tanh|number|trig functions
-add `+`, sub `-`, mul `*`, div `/`, mod `%`, pow `^`|number, number|arithmetic operations
-exp `e^`|number|_e_^number
+add, sub, mul, div, mod, pow|number, number|arithmetic operations
+exp|number|_e_^number
 lt, ln|number|base 10 and natural log
 log|number, number|2nd number is base
-sign `+-`|number|-1, 0, or 1 depending on the number's sign
-neg `_`|number|negates number
+sign|number|-1, 0, or 1 depending on the number's sign
+neg|number|negates number
 rnd|0 < integer <= 1000|generates random float with given integer precision
 hypot|number, number|(1st arg)^2 + (2nd arg)^2
 
@@ -33,11 +33,11 @@ hypot|number, number|(1st arg)^2 + (2nd arg)^2
 **Name**|**Arguments**|**Info**
 ---|---|---
 cmp|number, number|-1, 0, or 1 if x is <, =, or > 1
-lt `<`, gt `>`, lteq `>=`, gteq `<=`|number, number|comparison functions
-eq `=`|expression, expression|checks if 2 expressions are loosely equal
-eqs `==`|expression, expression|checks if 2 expressions are strictly equal
-if `?`|expression, list w/ 2 functions|if the expression is truthy, apply `T` to the 1st function in the list; otherwise, apply `F` to the 2nd function in the list
-not `!`|expression|logical NOT
+lt, gt, lteq, gteq|number, number|comparison functions
+eq|expression, expression|checks if 2 expressions are loosely equal
+eqs|expression, expression|checks if 2 expressions are strictly equal
+if|expression, list w/ 2 functions|if the expression is truthy, apply `T` to the 1st function in the list; otherwise, apply `F` to the 2nd function in the list
+not|expression|logical NOT
 and, or, xor|expression,expression|logical AND, OR, and XOR
 
 ##Conversion
@@ -46,10 +46,10 @@ and, or, xor|expression,expression|logical AND, OR, and XOR
 eval `|`|string|evaluate from string
 fc|number / list|from charcode
 tc|string|to charcode
-bool `,!`|expression|to boolean
-num `,$`|string|to number
-str `,'`|expression|to string
-src `,,`|expression|converts given parse tree during runtime into a source string
+bool|expression|to boolean
+num|string|to number
+str|expression|to string
+src|expression|converts given parse tree during runtime into a source string
 type|expression|expression type
 
 ##Iterables
@@ -57,15 +57,15 @@ This includes lists, strings, and numbers. Strings and numbers will often be tre
 
 **Name**|**Arguments**|**Info**
 ---|---|---
-len `__`|iterable|length
-con `&`|iterable, iterable|concatenation
+len|iterable|length
+con|iterable, iterable|concatenation
 rev|iterable|reverse
-get `:`|iterable, number / list of numbers|modular indexing; passing list of numbers as 2nd arg returns multiple indices
-map `->`|function, iterable|apply each item in list to function
-fold `+>`|list w/ function and expression, iterable|expression is accumulator, folds w/ function and iterable
-tkwh `_>`|function, iterable|drops elements from iterable until function returns truthy
-fltr `!>`|function, iterable|remove elements that return falsy when applied to function
-find `:>`|function, iterable|returns first element that returns truthy when applied to function
+get|iterable, number / list of numbers|modular indexing; passing list of numbers as 2nd arg returns multiple indices
+map|function, iterable|apply each item in list to function
+fold|list w/ function and expression, iterable|expression is accumulator, folds w/ function and iterable
+tkwh|function, iterable|drops elements from iterable until function returns truthy
+fltr|function, iterable|remove elements that return falsy when applied to function
+find|function, iterable|returns first element that returns truthy when applied to function
 sort|iterable|sort iterable
 sum|iterable|add all items in iterable
 prod|iterable|multiply all items in iterable
@@ -76,14 +76,14 @@ chunk `<|>`|iterable, number|chunk the iterable into parts with lengths of numbe
 ---|---|---
 max, min|list of numbers|maximum and minimum numbers
 rng|number, number|exclusive range
-join `><`|list, string|join list using string
+join|list, string|join list using string
 
 ##String
 Some of these functions may apply to numbers, too.
 
 **Name**|**Arguments**|**Info**
 ---|---|---
-split `<>`|regex, string|split 1st arg using 2nd arg
+split|regex, string|split 1st arg using 2nd arg
 mstr|regex, string|returns a list of all regex matches on the string, excluding capture group matches
 xstr|regex, string|returns a list of the first regex match overall along with the first match per capture group
 rstr|list w/ regex and substitution function/string, string|replace any matches in the string using the substitution function (which should take in a `xstr`-style list and return a substitution string/data) or string
@@ -94,5 +94,5 @@ rstr|list w/ regex and substitution function/string, string|replace any matches 
 S|expression, expression|apply 2nd arg to 1st arg
 K|expression, expression|return 1st arg
 I|expression|return expression
-sleep `%,`|number|halt the program for number microseconds
+sleep|number|halt the program for number microseconds
 T|function/partial application|returns a function that applies arguments in reverse order; **only works on builtins**
