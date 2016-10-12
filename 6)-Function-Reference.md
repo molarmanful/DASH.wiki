@@ -60,7 +60,7 @@ This includes lists, strings, and numbers. Strings and numbers will often be tre
 len|iterable|length
 con|iterable, iterable|concatenation
 rev|iterable|reverse
-get|iterable, number / list of numbers|modular indexing; passing list of numbers as 2nd arg returns multiple indices
+get|iterable, number / list of numbers|modular indexing
 map|function, iterable|apply each item in list to function
 fold|list w/ function and expression, iterable|expression is accumulator, folds w/ function and iterable
 tkwh|function, iterable|drops elements from iterable until function returns truthy
