@@ -70,6 +70,7 @@ sort|iterable|sort iterable
 sum|iterable|add all items in iterable
 prod|iterable|multiply all items in iterable
 chunk|iterable, number|chunk the iterable into parts with lengths of number
+shuf|iterable|randomizes iterable's order
 
 ##List
 **Name**|**Arguments**|**Info**
