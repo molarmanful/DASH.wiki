@@ -69,7 +69,7 @@ find|function, iterable|returns first element that returns truthy when applied t
 sort|iterable|sort iterable
 sum|iterable|add all items in iterable
 prod|iterable|multiply all items in iterable
-chunk `<|>`|iterable, number|chunk the iterable into parts with lengths of number
+chunk|iterable, number|chunk the iterable into parts with lengths of number
 
 ##List
 **Name**|**Arguments**|**Info**
