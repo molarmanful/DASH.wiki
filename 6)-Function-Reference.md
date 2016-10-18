@@ -43,7 +43,7 @@ and, or, xor|expression,expression|logical AND, OR, and XOR
 ##Conversion
 **Name**|**Arguments**|**Info**
 ---|---|---
-eval `|`|string|evaluate from string
+eval|string|evaluate from string
 fc|number / list|from charcode
 tc|string|to charcode
 bool|expression|to boolean
