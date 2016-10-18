@@ -24,6 +24,7 @@ These are alternative names for functions.
 `_`|neg
 `->`|map
 `+>`|fold
+`<+`|foldr
 `_>`|tkwl
 `!>`|fltr
 `:>`|find
