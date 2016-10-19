@@ -97,7 +97,7 @@ rstr|list w/ regex and substitution function, string|replace any matches in the 
 S|expression, expression|apply 2nd arg to 1st arg
 K|expression, expression|return 1st arg
 I|expression|return expression
-T|function/partial application|returns a function that applies arguments in reverse order; **only works on builtins**
+tt|function/partial application|returns a function that applies arguments in reverse order; **only works on builtins**
 
 ##Program Flow
 **Name**|**Arguments**|**Info**
