@@ -51,6 +51,7 @@ num|string|to number
 str|expression|to string
 src|expression|converts given parse tree during runtime into a source string
 type|expression|expression type
+var|variable/string,expression|store expression under variable name
 
 ##Iterables
 This includes lists, strings, and numbers. Strings and numbers will often be treated as single-char lists.
@@ -96,5 +97,9 @@ rstr|list w/ regex and substitution function, string|replace any matches in the 
 S|expression, expression|apply 2nd arg to 1st arg
 K|expression, expression|return 1st arg
 I|expression|return expression
-sleep|number|halt the program for number microseconds
 T|function/partial application|returns a function that applies arguments in reverse order; **only works on builtins**
+
+##Program Flow
+**Name**|**Arguments**|**Info**
+---|---|---
+sleep|number|halt the program for number microseconds
