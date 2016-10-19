@@ -51,7 +51,7 @@ num|string|to number
 str|expression|to string
 src|expression|converts given parse tree during runtime into a source string
 type|expression|expression type
-var|variable/string,expression|store expression under variable name
+var|variable,expression|store expression under variable name
 
 ##Iterables
 This includes lists, strings, and numbers. Strings and numbers will often be treated as single-char lists.
