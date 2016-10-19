@@ -79,7 +79,7 @@ shuf|iterable|randomizes iterable's order
 ---|---|---
 max, min|list of numbers|maximum and minimum numbers
 rng|number, number|exclusive range
-join|list, string|join list using string
+join|string, list|join list using string
 
 ##String
 Some of these functions may apply to numbers, too.
