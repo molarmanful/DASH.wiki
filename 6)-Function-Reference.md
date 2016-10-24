@@ -78,8 +78,9 @@ shuf|iterable|randomizes iterable's order
 **Name**|**Arguments**|**Info**
 ---|---|---
 max, min|list of numbers|maximum and minimum numbers
-rng|number, number|exclusive range
+rng|number, number|exclusive range; can be an infinite range
 join|string, list|join list using string
+gen|function|generates an infinite list from applying each index to the function
 
 ##String
 Some of these functions may apply to numbers, too.
