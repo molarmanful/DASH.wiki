@@ -61,7 +61,8 @@ This includes lists, strings, and numbers. Strings and numbers will often be tre
 len|iterable|length
 con|iterable, iterable|concatenation
 rev|iterable|reverse
-get|iterable, number / list of numbers|modular indexing
+get|number, iterable|modular indexing
+tk|number, iterable|get the first _n_ items in the iterable
 map|function, iterable|apply each item in list to function
 fold|list w/ function and expression, iterable|expression is accumulator, folds w/ function and iterable
 fold|list w/ function and expression, iterable|same as fold but from the right
