@@ -74,6 +74,10 @@ sum|iterable|add all items in iterable
 prod|iterable|multiply all items in iterable
 chunk|iterable, number|chunk the iterable into parts with lengths of number
 shuf|iterable|randomizes iterable's order
+unq|iterable|removes duplicates
+inx|iterable, iterable|set intersection
+uni|iterable, iterable|set union
+dff|iterable, iterable|set difference
 
 ##List
 **Name**|**Arguments**|**Info**
