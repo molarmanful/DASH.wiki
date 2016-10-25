@@ -31,6 +31,7 @@ These are alternative names for functions.
 `*>`|every
 `/>`|some
 `:`|get
+`:=`|set
 `><`|join
 `<>`|split
 `++`|con
