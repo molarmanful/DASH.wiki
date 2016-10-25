@@ -2,6 +2,7 @@
 These are alternative names for functions.
 
 **Alias**|**Function**
+---|---
 `+`|add
 `|^`|ceil
 `/`|div
