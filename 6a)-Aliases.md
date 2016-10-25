@@ -2,7 +2,6 @@
 These are alternative names for functions.
 
 **Alias**|**Function**
----|---
 `+`|add
 `|^`|ceil
 `/`|div
@@ -28,6 +27,8 @@ These are alternative names for functions.
 `_>`|tkwl
 `!>`|fltr
 `:>`|find
+`*>`|every
+`/>`|some
 `:`|get
 `><`|join
 `<>`|split
