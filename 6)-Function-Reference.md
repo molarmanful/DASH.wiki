@@ -18,7 +18,7 @@ E|0 < integer <= 1000|sets decimal precision of numbers
 abs|number|absolute value of number
 asin, acos, atan, asinh, acosh, atanh|number|arctrig functions
 atant|number, number|uses 2nd arg to determine sign of the atan function
-floor, trunc, ceil, round|number|rounding functions
+flr, trunc, ceil, round|number|rounding functions
 sin, cos, tan, sinh, cosh, tanh|number|trig functions
 add, sub, mul, div, mod, pow|number, number|arithmetic operations
 exp|number|_e_^number
