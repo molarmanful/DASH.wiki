@@ -65,7 +65,7 @@ get|number, iterable|modular indexing
 tk|number, iterable|get the first _n_ items in the iterable
 map|function, iterable|apply each item in list to function
 fold|list w/ function and expression, iterable|expression is accumulator, folds w/ function and iterable
-fold|list w/ function and expression, iterable|same as fold but from the right
+foldr|list w/ function and expression, iterable|same as fold but from the right
 tkwh|function, iterable|drops elements from iterable until function returns truthy
 fltr|function, iterable|remove elements that return falsy when applied to function
 find|function, iterable|returns first element that returns truthy when applied to function
