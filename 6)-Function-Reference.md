@@ -69,6 +69,8 @@ foldr|list w/ function and expression, iterable|same as fold but from the right
 tkwh|function, iterable|drops elements from iterable until function returns truthy
 fltr|function, iterable|remove elements that return falsy when applied to function
 find|function, iterable|returns first element that returns truthy when applied to function
+every|function, iterable|returns whether every element return truthy when applied to function
+some|function, iterable|returns whether some elements return truthy when applied to function
 sort|iterable|sort iterable
 sum|iterable|add all items in iterable
 prod|iterable|multiply all items in iterable
