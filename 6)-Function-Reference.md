@@ -38,7 +38,7 @@ eq|expression, expression|checks if 2 expressions are loosely equal
 eqs|expression, expression|checks if 2 expressions are strictly equal
 if|expression, list w/ 2 functions|if the expression is truthy, apply `T` to the 1st function in the list; otherwise, apply `F` to the 2nd function in the list
 not|expression|logical NOT
-and, or, xor|expression,expression|logical AND, OR, and XOR
+and, or, xor|expression, expression|logical AND, OR, and XOR
 
 ##Conversion
 **Name**|**Arguments**|**Info**
@@ -51,7 +51,7 @@ num|string|to number
 str|expression|to string
 src|expression|converts given parse tree during runtime into a source string
 type|expression|expression type
-var|variable,expression|store expression under variable name
+var|variable, expression|store expression under variable name
 
 ##Iterables
 This includes lists, strings, and numbers. Strings and numbers will often be treated as single-char lists.
