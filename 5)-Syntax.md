@@ -124,7 +124,7 @@ Takes a condition expression and 2 expressions, evaluating one or the other depe
 #. or
 [T??]
 
-[T?5?6] #. => 1
+[T?5?6] #. => 5
 [F?5?6] #. => 6
 
 #. each non-condition part can take multiple expressions
