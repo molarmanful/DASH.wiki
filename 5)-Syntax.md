@@ -109,7 +109,7 @@ a\5
 b\@#0
 
 #. Calling variables as a value
-#a #. => 5
+#a  #. => 5
 #. Calling variables as functions
 b 8 #. => 8
 ```
@@ -131,8 +131,8 @@ Takes a condition expression and 2 expressions, evaluating one or the other depe
 [T?+4 5;-6 7?9 8 6]
 ```
 ###Regular Expression `rgx`
-Not considered or treated as a true datatype, but is a standard format nonetheless. Regex's can either be a standalone string or a list with the regex body and its flag. DASH uses EMCAScript-flavored regex, although there are plans to create a custom flavor.
+Not considered or treated as a true datatype, but is a standard format nonetheless. Regex's can either be a standalone string or a `R` function application with the regex body and its flag. DASH uses EMCAScript-flavored regex, although there are plans to create a custom flavor.
 ```
-".+\s" #. A basic regex
-[".+\s","g"] #. A regex with the global flag
+".+\s"     #. A basic regex
+R".+\s""g" #. A regex with the global flag
 ```
