@@ -1,7 +1,9 @@
 ##`dash`
 ```
-dash --f=path/to/code.dash [--expr]
+dash [--f=path/to/code.dash] [--expr]
 ```
+If no flags are given, then a REPL will open up instead.
+
 Flag|Description
 ---|---
 `f`|Required, string. Path to file containing code.
