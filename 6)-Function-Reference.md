@@ -5,8 +5,8 @@ Built-in functions are always prefixed and will only contain 1 or 2 arguments.
 ---|---|---
 rl|n/a|string from user input
 rf|file path as string|file contents as string
-os|expression|outputs as source, returns arg
-ol|expression|outputs as string, returns arg
+os|expression|outputs (no trailing newline) as source, returns arg
+ol|expression|outputs (no trailing newline) as string, returns arg
 wf|file path as string, edits as string|overwrites file with edit, returns edit
 
 ##Math/Number
