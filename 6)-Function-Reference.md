@@ -59,7 +59,8 @@ This includes lists, strings, and numbers. Strings and numbers will often be tre
 **Name**|**Arguments**|**Info**
 ---|---|---
 len|iterable|length
-con|iterable, iterable|concatenation
+con|iterable, expression|concatenation; if the second argument is a list, it will concatenate each item in the list rather than the list itself 
+cat|iterable, expression|raw concatenation; concatenates with no special type treatment
 rev|iterable|reverse
 get|number, iterable|modular indexing
 tk|number, iterable|get the first _n_ items in the iterable
