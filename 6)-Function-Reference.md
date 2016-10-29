@@ -41,6 +41,8 @@ not|expression|logical NOT
 and, or, xor|expression, expression|logical AND, OR, and XOR
 
 ##Conversion
+See [Conversions](https://github.com/molarmanful/DASH/wiki/8)-Conversions) for more info.
+
 **Name**|**Arguments**|**Info**
 ---|---|---
 eval|string|evaluate from string
@@ -49,7 +51,7 @@ tc|string|to charcode
 bool|expression|to boolean
 num|string|to number
 str|expression|to string
-src|expression|converts given parse tree during runtime into a source string
+src|expression|to source as string
 type|expression|expression type
 var|variable, expression|store expression under variable name
 
