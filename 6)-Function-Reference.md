@@ -45,7 +45,8 @@ See [Conversions](https://github.com/molarmanful/DASH/wiki/8\)-Conversions) for 
 
 **Name**|**Arguments**|**Info**
 ---|---|---
-eval|string|evaluate from string
+eval|string|evaluate as expression
+sh|string|execute shell command
 fc|number / list|from charcode
 tc|string|to charcode
 bool|expression|to boolean
