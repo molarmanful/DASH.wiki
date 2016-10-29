@@ -41,7 +41,7 @@ not|expression|logical NOT
 and, or, xor|expression, expression|logical AND, OR, and XOR
 
 ##Conversion
-See [Conversions](https://github.com/molarmanful/DASH/wiki/8)-Conversions) for more info.
+See [Conversions](https://github.com/molarmanful/DASH/wiki/8\)-Conversions) for more info.
 
 **Name**|**Arguments**|**Info**
 ---|---|---
