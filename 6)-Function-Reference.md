@@ -115,4 +115,4 @@ tt|function/partial application|returns a function that applies arguments in rev
 **Name**|**Arguments**|**Info**
 ---|---|---
 sleep|number|halt the program for number of microseconds
-stop|expression|stops the program completely
+exit|expression|stops the program completely
