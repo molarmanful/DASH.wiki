@@ -85,6 +85,7 @@ unq|iterable|removes duplicates
 inx|iterable, iterable|set intersection
 uni|iterable, iterable|set union
 dff|iterable, iterable|set difference
+cns|number, iterable|get consecutive overlapping sequences of length number
 
 ##List
 **Name**|**Arguments**|**Info**
