@@ -26,6 +26,7 @@ These are alternative names for functions.
 `+>`|fold
 `<+`|foldr
 `_>`|tkwl
+`~>`|drwl
 `!>`|fltr
 `:>`|find
 `*>`|every
@@ -44,3 +45,4 @@ These are alternative names for functions.
 `|`|or
 `$`|xor
 `!`|not
+`'`|tsp
