@@ -131,7 +131,7 @@ Takes a condition expression and 2 expressions, evaluating one or the other depe
 [T?+4 5;-6 7?9 8 6]
 ```
 ###Regular Expression `rgx`
-Not considered or treated as a true datatype, but is a standard format nonetheless. Regex's can either be a standalone string or a `R` function application with the regex body and its flag. DASH uses EMCAScript-flavored regex, although there are plans to create a custom flavor.
+Not considered or treated as a true datatype, but is a standard format nonetheless. Regex's can either be a standalone string or a `R` function application with the regex body and its flag. DASH currently uses the [XRegExp](http://xregexp.com) flavor, although there are plans to create a custom flavor.
 ```
 ".+\s"     #. A basic regex
 R".+\s""g" #. A regex with the global flag
