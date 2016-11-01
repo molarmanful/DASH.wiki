@@ -67,6 +67,7 @@ cat|iterable, expression|raw concatenation; concatenates with no special type tr
 rev|iterable|reverse
 get|number, iterable|modular indexing
 tk|number, iterable|get the first _n_ items in the iterable
+tk|number, iterable|remove the first _n_ items in the iterable
 map|function, iterable|apply each item in list to function
 fold|list w/ function and expression, iterable|expression is accumulator, folds w/ function and iterable
 foldr|list w/ function and expression, iterable|same as fold but from the right
