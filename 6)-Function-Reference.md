@@ -87,6 +87,7 @@ uni|iterable, iterable|set union
 dff|iterable, iterable|set difference
 cns|number, iterable|get consecutive overlapping sequences of length number
 ind|iterable|wrap each item in the iterable with a list containing the index of the item and the item itself
+cyc|iterable|generate an infinite list that repeats each item in the 
 
 ##List
 **Name**|**Arguments**|**Info**
