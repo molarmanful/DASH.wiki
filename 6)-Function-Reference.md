@@ -120,3 +120,4 @@ tt|function/partial application|returns a function that applies arguments in rev
 sleep|number|halt the program for number of microseconds
 exit|expression|stops the program completely
 while|list w/ 2 functions, expression|repeatedly applies expression to second function while expression applied to first function returns truthy
+pkg|string|imports a package from the local `dpm` folder
