@@ -46,3 +46,4 @@ These are alternative names for functions.
 `$`|xor
 `!`|not
 `'`|tsp
+`,`|ind
