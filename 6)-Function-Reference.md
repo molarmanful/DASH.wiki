@@ -28,6 +28,7 @@ sign|number|-1, 0, or 1 depending on the number's sign
 neg|number|negates number
 rnd|0 < integer <= 1000|generates random float with given integer precision
 hypot|number, number|(1st arg)^2 + (2nd arg)^2
+hx, bn, ot|number|decimal to hex/binary/octal
 
 ##Logic
 **Name**|**Arguments**|**Info**
@@ -108,6 +109,8 @@ split|regex, string|split 1st arg using 2nd arg
 mstr|regex, string|returns a list of all regex matches on the string, excluding capture group matches
 xstr|regex, string|returns a list of the first regex match overall along with the first match per capture group
 rstr|list w/ regex and substitution function, string|replace any matches in the string using the substitution function (which should take in a `xstr`-style list and return a substitution string/data) or string
+lc|string|lowercase
+uc|string|uppercase
 
 ##Function
 **Name**|**Arguments**|**Info**
