@@ -39,6 +39,12 @@ Numbers can have a precision of up to 1000 as set with the `E` function. Negatio
 5.8e-6
 oo #. Infinity
 ```
+Hex, binary, and octal literals are also allowed and can have decimals:
+```
+0b1011
+0o1842
+0x1a5f
+```
 ###String `str`
 Strings are a bit strange in terms of escaping.
 ```
