@@ -98,6 +98,7 @@ max, min|list of numbers|maximum and minimum numbers
 rng|number, number|exclusive range; can be an infinite range
 join|string, list|join list using string
 gen|function|generates an infinite list from applying each index to the function
+genc|function,expression|generates an infinite list from repeatedly applying the previous list item to the function
 tsp|list w/ 2 iterables|transpose; swaps rows with columns
 
 ##String
