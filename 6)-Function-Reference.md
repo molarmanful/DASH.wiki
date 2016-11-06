@@ -101,6 +101,16 @@ gen|function|generates an infinite list from applying each index to the function
 genc|function,expression|generates an infinite list from repeatedly applying the previous list item to the function
 tsp|list w/ 2 iterables|transpose; swaps rows with columns
 
+##Object
+Some of these function can be used on lists.
+
+**Name**|**Arguments**|**Info**
+---|---|---
+key|object|list of keys
+val|object|list of values
+pk|list of keys,object|pick key-value pairs whose key appear in the list
+om|list of keys,object|omit key-value pairs whose key appear in the list
+
 ##String
 Some of these functions may apply to numbers, too.
 
