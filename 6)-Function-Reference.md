@@ -58,7 +58,7 @@ type|expression|expression type
 var|variable, expression|store expression under variable name
 
 ##Iterables
-This includes lists, strings, and numbers. Strings (and sometimes numbers) will often be treated as single-char lists.
+This includes lists, strings, numbers, and objects. Strings (and sometimes numbers) will often be treated as single-char lists.
 
 **Name**|**Arguments**|**Info**
 ---|---|---
