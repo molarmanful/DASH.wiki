@@ -48,7 +48,7 @@ See [Conversions](https://github.com/molarmanful/DASH/wiki/8\)-Conversions) for 
 ---|---|---
 eval|string|evaluate as expression
 sh|string|execute shell command
-js|string|execute Node.js code; especially useful for packages
+js|string|execute Node.js code
 fc|number / list|from charcode
 tc|string|to charcode
 bool|expression|to boolean
