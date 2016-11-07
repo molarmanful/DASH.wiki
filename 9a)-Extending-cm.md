@@ -13,4 +13,25 @@ Pay special attention to:
 - `cm`, `vs`: `cm` holds built-in functions, `vs` holds preinitialized variables
 - `error`, `ERR`: error display/formatting
 - `ua`: handling de Bruijn indices substitution for applications with `def`
-- `I`, `exec`: `I` does 1 round of evaluation, `exec` decides when to stop executing `I`
+- `I`, `exec`: `I` simplifies the parse tree, `exec` decides when to stop executing `I`
+
+##Small Example
+Assumes that all of these files (except for `usage.dash`) are contained in a package called `x`.
+###pkg
+```
+x.dash
+```
+###x.dash
+```
+js rf "x.js"
+```
+It's cleaner to keep the Javascript in a separate file to avoid any backslash-escaping issues.
+###x.js
+```
+cm.test=x=>str("Test passed!")
+```
+###usage.dash
+```
+pkg"x";test0
+```
+This should return `"Test passed!"`
