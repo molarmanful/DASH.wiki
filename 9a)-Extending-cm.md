@@ -7,7 +7,7 @@ To start, you should familiarize yourself with the DASH source code (especially 
 Pay special attention to: 
 
 - `len`: length calculation
-- `tru`, `str`, `num`, `ls`, `obj`, `vr`, `app`, `pt`, `def`, `fn`, `a`, `rgx`: convenience function for wrapping/coercing into datatypes
+- `tru`, `str`, `num`, `ls`, `obj`, `vr`, `app`, `pt`, `def`, `fn`, `a`, `rgx`: convenience functions for wrapping/coercing into datatypes
 - `form`, `sform`: output formatting
 - `pkg`: gets packages by name
 - `cm`, `vs`: `cm` holds built-in functions, `vs` holds preinitialized variables
