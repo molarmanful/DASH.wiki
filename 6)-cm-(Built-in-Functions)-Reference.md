@@ -68,6 +68,8 @@ con|iterable, expression|concatenation; if the second argument is a list, it wil
 cat|iterable, expression|raw concatenation; concatenates with no special type treatment
 rev|iterable|reverse
 get|number, iterable|modular indexing
+set|list w/ index and expression, iterable|change item at index to expression
+ins|list w/ index and expression, iterable|add expression to list at index
 tk|number, iterable|get the first _n_ items in the iterable
 tk|number, iterable|remove the first _n_ items in the iterable
 map|function, iterable|apply each item in list to function
