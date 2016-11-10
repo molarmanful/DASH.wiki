@@ -81,7 +81,7 @@ fltr|function, iterable|remove elements that return falsy when applied to functi
 find|function, iterable|returns first element that returns truthy when applied to function
 every|function, iterable|returns whether every element return truthy when applied to function
 some|function, iterable|returns whether some elements return truthy when applied to function
-sort|iterable|sort iterable
+sort|function, iterable|sort iterable based on the results of applying each item to function
 sum|iterable|add all items in iterable
 prod|iterable|multiply all items in iterable
 chunk|number, iterable|chunk the iterable into parts with lengths of number
