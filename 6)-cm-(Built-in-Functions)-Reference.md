@@ -35,8 +35,7 @@ hx, bn, ot|number|decimal to hex/binary/octal
 ---|---|---
 cmp|number, number|-1, 0, or 1 if x is <, =, or > 1
 lt, gt, lteq, gteq|number, number|comparison functions
-eq|expression, expression|checks if 2 expressions are loosely equal
-eqs|expression, expression|checks if 2 expressions are strictly equal
+eq|expression, expression|checks if 2 expressions are loosely equal; for strict equal, check for equal types
 if|expression, list w/ 2 functions|if the expression is truthy, apply `T` to the 1st function in the list; otherwise, apply `F` to the 2nd function in the list
 not|expression|logical NOT
 and, or, xor|expression, expression|logical AND, OR, and XOR
