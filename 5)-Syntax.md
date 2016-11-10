@@ -148,8 +148,8 @@ Not considered or treated as a true datatype, but is a standard format nonethele
 R".+\s""g" #. A regex with the global flag
 ```
 ###Composition `comp`
-Also not really a true datatype but rather syntactic sugar. This will take 2 functions f and g and return @f g #0.
+Also not really a true datatype but rather syntactic sugar. Becomes an application to the `ss` function.
 ```
-f\cos.sin; #. => @cos sin #0
+f\cos.sin; #. => ss[cos;sin]
 f pi       #. => 1
 ```
