@@ -13,6 +13,6 @@
 - To number: Return the length of the list.
 - To boolean: Make lists of length 0 false, and anything else true.
 
-##From boolean
+##From Boolean
 - To string: Enclose with strings.
 - To number: Make false 0, and true 1.
