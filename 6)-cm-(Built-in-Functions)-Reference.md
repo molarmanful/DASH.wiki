@@ -130,7 +130,8 @@ uc|string|uppercase
 **Name**|**Arguments**|**Info**
 ---|---|---
 S|expression, expression|apply 2nd arg to 1st arg
-ss|list w/ functions, expression|creates a composition of functions to apply
+ss|list w/ functions, expression|creates a composition of functions to apply to expression
+sS|function, list|applies list items to function
 K|expression, expression|return 1st arg
 I|expression|return expression
 tt|function/partial application|returns a function that applies arguments in reverse order; **only works on builtins**
