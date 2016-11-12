@@ -111,8 +111,8 @@ DASH's lambda system uses a zero-indexed version of De Bruijn indices. `@` is a 
 #. aka the K-combinator
 @@#1
 ```
-###Variable Declarations `var`
-Takes an expression and stores it to a valid name for future use. Variables can only be stored once; any future attempts to store another value to that variable will have no effect on the variable's value.
+###Variable Declaration `var` and Variable Reference `ref`
+Takes an expression and stores it to a valid name for future use. Variables can be overwritten. The parser will try to guess whether a variable should be applied or not; adding `#` in front of a variable will force it to be a value rather than an applicable function.
 ```
 #. Store 5 to a
 a\5
