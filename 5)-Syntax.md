@@ -77,7 +77,7 @@ Objects can take strings, numbers, and function names as object keys. Keys and v
 {0\5;a\7;"#\,"\7}  #. note that semicolons are optional in most cases
 ```
 ###Expression `arg`
-An expression executes everything inside it before returning the last result. This can also be used as a parser cue.
+This executes everything inside it before returning the last result. This can also be used as a parser cue.
 ```
 (5 6 7)    #. => 7
 ("asdf" 7) #. => 7
