@@ -147,3 +147,10 @@ Not considered or treated as a true datatype, but is a standard format nonethele
 ".+\s"     #. A basic regex
 R".+\s""g" #. A regex with the global flag
 ```
+###Evaluation Block `ev`
+This is an easy way to create locally scoped variables. Each evaluation block takes a series of expressions wrapped in `{}`, followed by a valid variable declaration.
+```
+{+1x}x\5 #. => 6
+{{+#x#y}y\6}x\5 #. => 11
+{{+#x#x}x\6}x\5 #. => 12, because the inner scope overrides the outer scope
+```
