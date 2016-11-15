@@ -56,6 +56,8 @@ str|expression|to string
 src|expression|to source as string
 type|expression|expression type
 var|variable, expression|store expression under variable name
+obj|list w/ iterables of length>2|convert list to object w/ each iterable as a key-value pair
+obl|list|convert list to object with indices as keys
 
 ##Iterables
 This includes lists, strings, numbers, and objects. Strings (and sometimes numbers) will often be treated as single-char lists.
